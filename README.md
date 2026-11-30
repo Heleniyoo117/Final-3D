@@ -11,7 +11,15 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+Game Developer：Xiangyi Lu
+
+Playtest Experience:
+
+I really enjoyed the colorful background and the variety of food items in the game, including roasted chicken, hamburgers, croissants, donuts, and milk cartons. The cat moved smoothly using the A/D keys and jumped properly with the W key, and the countdown timer was displayed correctly and updated throughout the game.
+
+Bugs Found:
+
+No bugs were found during my playtest.
 
 #### Report 2
 TODO.
