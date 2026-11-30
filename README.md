@@ -22,7 +22,15 @@ Bugs Found:
 No bugs were found during my playtest.
 
 #### Report 2
-TODO.
+Game Developer：Hai Hu
+
+Playtest Experience:
+
+I really liked the soft pink background, which was visually appealing and comfortable to look at, as well as the interesting anime-style character and the variety of food items, such as hamburgers and fried chicken. I especially enjoyed the creative idea of replacing the original kicking animation with a finger-gun gesture, and the game ran smoothly throughout my playtest.
+
+Bugs Found:
+
+No bugs were found during my playtest.
 
 ### Milestone 2
 #### Report 1
